@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kavi Priya J — Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=DM+Sans:wght@400;500;700&family=Playfair+Display:ital,wght@0,500;0,700;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="brand">
+      <span class="brand-script">Kavi Priya</span>
+      <span class="brand-sub">DATA &amp; SOFTWARE</span>
+    </div>
+    <nav class="nav-links">
+      <a href="#about">ABOUT ME</a>
+      <a href="#grid">EDUCATION</a>
+      <a href="#work">PROJECTS</a>
+      <a href="#contact">CONTACT</a>
+    </nav>
+    <button class="btn-pill btn-dark" onclick="openModal()">
+      LET'S TALK <span class="arrow">↗</span>
+    </button>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section class="hero">
+    <div class="hero-left">
+      <p class="eyebrow">HELLO, I'M <span class="sparkle">✦</span></p>
+      <h1 class="hero-title">
+        Kavi Priya<br />
+        <span class="script-accent">Data Analyst</span>
+        <span class="role-caps">&amp; DEVELOPER</span>
+      </h1>
+      <div class="tagline-pill">TURNING DATA INTO ACTIONABLE INSIGHTS.</div>
+      <p class="hero-desc">
+        Motivated and enthusiastic graduate seeking an entry-level opportunity to apply academic knowledge, technical skills, and problem-solving abilities while contributing effectively to organizational growth and continuous learning.
+      </p>
+      <a href="#work" class="btn-pill btn-dark">
+        VIEW MY WORK <span class="circle-arrow">→</span>
+      </a>
+    </div>
+
+    <div class="hero-right">
+      <div class="portrait-arch">
+        <!-- Replace with your own photo at /static/profile.jpg -->
+       <img src="/static/profile.jpg" alt="Kavi Priya J" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+        <div class="portrait-fallback">KP</div>
+      </div>
+
+      <div class="social-card">
+        <a href="https://github.com/Kavipriya11-J" target="_blank" rel="noopener">
+          <span class="social-icon">GH</span>
+          <div>
+            <strong>GitHub</strong>
+            <small>@Kavipriya11-J</small>
+          </div>
+        </a>
+        <a href="https://www.linkedin.com/in/kavipriya-jaisankar-285a5a2a3" target="_blank" rel="noopener">
+          <span class="social-icon">in</span>
+          <div>
+            <strong>LinkedIn</strong>
+            <small>kavipriya-jaisankar</small>
+          </div>
+        </a>
+        <a href="mailto:kavipriyajaisankar2005@email.com">
+          <span class="social-icon">@</span>
+          <div>
+            <strong>Email</strong>
+            <small>kavipriyajaisankar2005</small>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- DARK ABOUT BAND -->
+  <section id="about" class="about-band">
+    <div class="about-col about-bio">
+      <p class="eyebrow light">ABOUT ME</p>
+      <h2>I'm Kavi Priya!</h2>
+      <p>
+        Currently pursuing my Master of Computer Applications (MCA) at Shrimati Indira Gandhi College, Tiruchirappalli (Bharathidasan University), following a BCA with 80.4%. I specialize in Python, SQL, Power BI, and web fundamentals to build practical, data-driven solutions.
+      </p>
+    </div>
+
+    <div class="about-col about-details">
+      <div class="detail-row">
+        <span class="detail-icon">⌖</span>
+        <span>Aranthangi, Pudukkottai, Tamil Nadu</span>
+      </div>
+      <div class="detail-row">
+        <span class="detail-icon">✉</span>
+        <span>kavipriyajaisankar2005@email.com</span>
+      </div>
+      <div class="detail-row">
+        <span class="detail-icon">✆</span>
+        <span>+91 63808 72139</span>
+      </div>
+      <div class="detail-row">
+        <span class="detail-icon">◈</span>
+        <span>Bharathidasan University</span>
+      </div>
+    </div>
+
+    <div class="about-col about-monogram">
+      <div class="monogram-ring">
+        <span class="monogram-letter">K</span>
+        <span class="monogram-sub">Kavi Priya</span>
+        <span class="monogram-tiny">PORTFOLIO</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3-COLUMN BENTO GRID -->
+  <section id="grid" class="bento-grid">
+    <!-- Column 1: Education -->
+    <div class="bento-col bento-light">
+      <h3 class="section-label">EDUCATION</h3>
+      <ul class="icon-list">
+        <li>
+          <span class="list-dot">🎓</span>
+          <div>
+            <strong>MCA — Computer Applications</strong>
+            <small>Shrimati Indira Gandhi College, Trichy • 2025 – Present</small>
+          </div>
+        </li>
+        <li>
+          <span class="list-dot">🎓</span>
+          <div>
+            <strong>BCA — 80.4%</strong>
+            <small>Sri Venkateswara College, Peravurani • 2022 – 2025</small>
+          </div>
+        </li>
+        <li>
+          <span class="list-dot">📘</span>
+          <div>
+            <strong>HSC — 48%</strong>
+            <small>DR. J.C. Kumarappa Vidya Mandir • 2022</small>
+          </div>
+        </li>
+        <li>
+          <span class="list-dot">📘</span>
+          <div>
+            <strong>SSLC — 57%</strong>
+            <small>DR. J.C. Kumarappa Vidya Mandir • 2020</small>
+          </div>
+        </li>
+      </ul>
+    </div>
+
+    <!-- Column 2: Skills -->
+    <div class="bento-col bento-offwhite">
+      <h3 class="section-label">MY SKILLS</h3>
+      <p class="sub-label">Domain &amp; Computer Tools</p>
+      <div class="tool-badges">
+        <span class="badge-dark">Py</span>
+        <span class="badge-dark">SQL</span>
+        <span class="badge-light">BI</span>
+        <span class="badge-light">XLS</span>
+        <span class="badge-dark">Tally</span>
+      </div>
+
+      <p class="sub-label">Technical Stack</p>
+      <div class="check-grid">
+        <span>✓ Python</span>
+        <span>✓ SQL</span>
+        <span>✓ Power BI</span>
+        <span>✓ Tally</span>
+        <span>✓ MS Excel</span>
+        <span>✓ MS Word &amp; PPT</span>
+      </div>
+    </div>
+
+    <!-- Column 3: Internship & Certifications -->
+    <div class="bento-col bento-dark">
+      <h3 class="section-label light">EXPERIENCE</h3>
+      <div class="exp-header">
+        <span class="exp-icon">💼</span>
+        <div>
+          <strong>CodeAlpha — Virtual Internship</strong>
+          <small>Data Analytics • Aug 2026 – Sep 2026</small>
+        </div>
+      </div>
+
+      <p class="sub-label light" style="margin-top:20px;">Certifications</p>
+      <ul class="check-list-light">
+        <li>✓ NoviTech — UI/UX Design (2025)</li>
+        <li>✓ Infosys Springboard — Basics of Python (2025)</li>
+        <li>✓ NoviTech — Internet of Things (2024)</li>
+        <li>✓ Naan Mudhalvan — Oracle Cloud Infrastructure (2023)</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- BOTTOM 3-COLUMN SECTION -->
+  <section id="work" class="bottom-grid">
+    <!-- Why Choose Me -->
+    <div class="bottom-col">
+      <h3 class="section-label">COMPETENCIES</h3>
+      <div class="competency-grid">
+        <div class="comp-item">
+          <div class="comp-circle">◈</div>
+          <span>Problem Solving</span>
+        </div>
+        <div class="comp-item">
+          <div class="comp-circle">⚡</div>
+          <span>Learning Agility</span>
+        </div>
+        <div class="comp-item">
+          <div class="comp-circle">⚖</div>
+          <span>Decision Making</span>
+        </div>
+        <div class="comp-item">
+          <div class="comp-circle">◷</div>
+          <span>Time Management</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Featured Work -->
+    <div class="bottom-col work-col">
+      <h3 class="section-label">MY WORK</h3>
+      <div class="project-card">
+        <div class="project-meta">
+          <span class="tag">HTML</span>
+          <span class="tag">JavaScript</span>
+          <span class="tag">Python</span>
+        </div>
+        <h4>Real-Time Challenge of OTP Scams &amp; Mitigation Strategies</h4>
+        <p>
+          Addresses how scammers trick people into sharing one-time passwords by impersonating banks to steal money within seconds during live calls, outlining practical mitigation strategies.
+        </p>
+      </div>
+    </div>
+
+    <!-- Contact CTA -->
+    <div id="contact" class="bottom-col cta-col">
+      <h3 class="section-label">LET'S WORK TOGETHER!</h3>
+      <p>Have an opportunity or project in mind? Let's build something impactful together.</p>
+      <button class="btn-pill btn-dark" onclick="openModal()">
+        LET'S TALK <span class="arrow">↗</span>
+      </button>
+    </div>
+  </section>
+
+  <!-- FOOTER BAR -->
+  <footer class="footer-bar">
+    <span>✦</span> Let's Build Something <em class="footer-script">Impactful</em> Together. <span>✦</span>
+  </footer>
+
+  <!-- CONTACT MODAL -->
+  <div id="contactModal" class="modal-backdrop">
+    <div class="modal-box">
+      <button class="modal-close" onclick="closeModal()">×</button>
+      <h3>Send a Message</h3>
+      <p>Reach out to Kavi Priya J directly via this form.</p>
+      <form id="contactForm">
+        <input type="text" id="name" placeholder="Your Name" required />
+        <input type="email" id="email" placeholder="Your Email" required />
+        <textarea id="message" rows="4" placeholder="Your Message" required></textarea>
+        <button type="submit" class="btn-pill btn-dark" style="width:100%; justify-content:center;">
+          SEND MESSAGE ↗
+        </button>
+      </form>
+      <p id="formStatus" class="form-status"></p>
+    </div>
+  </div>
+
+  <script src="/static/script.js"></script>
+</body>
+</html>
